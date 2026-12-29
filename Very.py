@@ -43,14 +43,14 @@ except ImportError:
 # CREDENTIALS  (defaults — override via env vars)
 # ⚠️ ROTATE ALL OF THESE at openapi.ctrader.com + platform.mistral.ai
 # ─────────────────────────────────────────────────────────────
-CLIENT_ID     = os.getenv("CTRADER_CLIENT_ID",     "51317_DKjunB5nk3oJMkiYtzSH0H8AjZDYFe0JjrSP1kjk7bJeFfCY8t")
-CLIENT_SECRET = os.getenv("CTRADER_CLIENT_SECRET", "ZGxykuyDcmFnYFIpGjtxQYLMGsZXYAfTEAKnH6OMXW48u7Ymnx")
-ACCESS_TOKEN  = os.getenv("CTRADER_ACCESS_TOKEN",  "7DPpbaoWIfP6bcSwrAECy2ernCTAxmhwXmKYjn0hsdw")
-ACCOUNT_ID    = int(os.getenv("CTRADER_ACCOUNT_ID", "49698319"))
+CLIENT_ID     = os.getenv("CTRADER_CLIENT_ID",    ")
+CLIENT_SECRET = os.getenv("CTRADER_CLIENT_S)
+ACCESS_TOKEN  = os.getenv("CTRADER_ACCESS_TOKEN", )
+ACCOUNT_ID    = int(os.getenv("CTRADER_ACCOUNT_ID", ""))
 HOST          = os.getenv("CTRADER_HOST", "demo.ctraderapi.com")
 PORT          = int(os.getenv("CTRADER_PORT", "5035"))
 
-MISTRAL_API_KEY  = os.getenv("MISTRAL_API_KEY",  "C7naHhhwwtNmShCTHAYb6FroqQdo4wm6")
+MISTRAL_API_KEY  = os.getenv("MISTRAL_API_KEy")
 MISTRAL_MODEL    = os.getenv("MISTRAL_MODEL",    "mistral-small-latest")
 MISTRAL_TIMEOUT  = float(os.getenv("MISTRAL_TIMEOUT", "15.0"))
 MISTRAL_REQUIRED = os.getenv("MISTRAL_REQUIRED", "1") == "1"
